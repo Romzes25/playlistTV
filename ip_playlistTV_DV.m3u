@@ -15,7 +15,7 @@ http://uhugktfh.megogo.xyz/iptv/BV4SSQ9PRKF2CW/15333/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
 http://dmitry-tv.ddns.net/hls/smotrim/region/CH_RUSSIA1_DV_VLD.m3u8
 
-#EXTINF:-1 tvg-shift=0 channel-number=3  tvg-name="Матч!" tvg-id="match-tv" tvg-logo="https://fb-cdn.matchtv.ru/files/default/upload/0c38/1c08/0c381c0829f5f8d034edc08955310c45.png",Матч! ТВ (+7)
+#EXTINF:-1 tvg-shift=0 channel-number=3  tvg-name="Матч!" tvg-id="match-tv" tvg-logo="https://fb-cdn.matchtv.ru/files/default/upload/0c38/1c08/0c381c0829f5f8d034edc08955310c45.png",Матч! ТВ (+7) [Проф. Работы]
 #EXTGRP:Спорт ⚽️
 #EXTVLCOPT:network-caching=1500
 #EXTVLCOPT:http-reconnect=true
@@ -57,7 +57,7 @@ http://dmitry-tv.ddns.net/hls/smotrim/region/CH_RUSSIA24_DV_VLD.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
 http://dmi3y-tv.online/hls/DVB-T2/CH_KARUSEL_7.m3u8
 
-#EXTINF:-1 tvg-shift=0 channel-number=9 tvg-name="ОТР (+8)" tvg-id="otr-pl8" tvg-logo="https://cdn.otr-online.ru/public/icons/logo_new.svg",ОТР (+7)
+#EXTINF:-1 tvg-shift=0 channel-number=9 tvg-name="ОТР (+8)" tvg-id="otr-pl8" tvg-logo="https://cdn.otr-online.ru/public/icons/logo_new.svg",ОТР (+7) [Проф. Работы]
 #EXTGRP:Федеральный
 #EXTVLCOPT:network-caching=1500
 #EXTVLCOPT:http-reconnect=true
@@ -110,7 +110,7 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_7/variant.m3u8
 #EXTVLCOPT:network-caching=1500
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://s.only4.tv/7566/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/6046/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 channel-number=17 tvg-name="Звезда (+7)" tvg-id="zvezda-pl7" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/звезда_плюс7.gif",Звезда (+7)
 #EXTGRP:Федеральный
@@ -159,7 +159,7 @@ https://s97982.cdn.ngenix.net/hls/CH_R27_STSLOVE/variant.m3u8
 #EXTVLCOPT:network-caching=1500
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://s.only4.tv/7553/video.m3u8?token=JrLZMb4oeo
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_7/variant.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Че! (+7)" tvg-id="che-pl7" tvg-logo="https://chetv.ru/build/img/logo-che.svg",Че! (+7)
 #EXTGRP:Развлекательные
@@ -173,21 +173,21 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ_7/variant.m3u8
 #EXTVLCOPT:network-caching=1500
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://s.only4.tv/7569/video.m3u8?token=JrLZMb4oeo
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_7/variant.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Ю (+7)" tvg-id="yu-pl7" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/ю_плюс7.png",Ю (+7)
 #EXTGRP:Развлекательные
 #EXTVLCOPT:network-caching=1500
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://s.only4.tv/7581/video.m3u8?token=JrLZMb4oeo
+http://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="ОТВ Приморье" tvg-id="otv-primorie" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/ОТВ_Владивосток_logo.png",ОТВ Владивосток
 #EXTGRP:Региональные
 #EXTVLCOPT:network-caching=1500
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-https://s91030.cdn.ngenix.net/hls/CH_R25_OTT_DV_VLD_OTV/variant.m3u8
+https://s91030.cdn.ngenix.net/hls/CH_R25_OTT_DV_VLD_OTV/variant.m3u8?version=2
 
 #EXTINF:-1 tvg-shift=0 tvg-name="2x2 (+7)" tvg-id="2na2-pl7" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/2x2_плюс7.gif",2x2 (+7)
 #EXTGRP:Мультфильмы
@@ -225,7 +225,7 @@ https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/track_105_7cd61590/ch
 #EXTVLCOPT:network-caching=1500
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://s.only4.tv/6206/video.m3u8?token=JrLZMb4oeo
+http://ottlinks.club/hls/kz9fw4s2jx/1031.m3u8
 
 #EXTINF:-1 tvg-name="Видеокассета" tvg-id="no_epg_cinema" tvg-logo="https://raw.githubusercontent.com/Romzes25/playlistTV/master/imgtv/Видеокассета.gif",Видеокассета
 #EXTGRP:Фильмы 📽;VHS 📼
@@ -239,21 +239,21 @@ http://kinowalk.hopto.org/vhs90e_live
 #EXTVLCOPT:network-caching=1500
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://195.64.140.147:10166/166
+http://45.11.139.43:8555/vremya/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Дом кино" tvg-id="domkino" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/дом_кино_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/дом_кино.png",Дом кино
 #EXTGRP:Фильмы 📽
 #EXTVLCOPT:network-caching=1500
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://195.64.140.147:10057/57
+https://streaming.televizor-24-tochka.ru/live/44.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Дом кино Премиум" tvg-id="domkino-premium" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/дом_кино_премиум_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/дом_кино_премиум.png",Дом кино Премиум
 #EXTGRP:Фильмы 📽
 #EXTVLCOPT:network-caching=1500
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://s.only4.tv/2205/video.m3u8?token=JrLZMb4oeo
+http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/5082/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Дорама" tvg-id="dorama" tvg-anyquality=1 tvg-logo="https://i.imgur.com/ZH5LuXU.png",Дорама
 #EXTGRP:Фильмы 📽
@@ -267,7 +267,7 @@ https://fs.uplink.kz/dorama/tracks-v1a1/mono.ts.m3u8?token=onlinetv
 #EXTVLCOPT:network-caching=1500
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://ottlinks.club/hls/kz9fw4s2jx/903.m3u8
+http://9ynqmie5.velstraso.top/iptv/69MMWMTC4WNS7Y/914/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Еврокино" tvg-id="evrokino" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/еврокино.png",Еврокино
 #EXTGRP:Фильмы 📽
@@ -298,7 +298,7 @@ http://91.205.196.7:8000/play/a02r
 #EXTINF:-1 tvg-shift=0 tvg-name="Камеди" tvg-id="kamedi" tvg-anyquality=1 tvg-logo="https://i.imgur.com/UU4SGuk.png",Камеди
 #EXTGRP:Фильмы 📽
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://s.only4.tv/6207/video.m3u8?token=JrLZMb4oeo
+http://9ynqmie5.velstraso.top/iptv/69MMWMTC4WNS7Y/9091/index.m3u8
 
 #EXTINF:-1 tvg-name="KACCETA" tvg-id="no_epg_cinema"  tvg-logo="https://images.live.vkvideo.ru/user/19254112/avatar?change_time=1736877622&croped=1&mh=140&mw=140",КАССЕТА [НЕ Исправен!]
 #EXTGRP:Фильмы 📽
@@ -323,7 +323,7 @@ http://185.46.16.239:8000/Kino_TV
 #EXTINF:0 tvg-rec="0" tvg-name="КиноКульт" tvg-id="kinokult" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/kinokult.png",КиноКульт
 #EXTGRP:Фильмы 📽
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://s.only4.tv/10877/video.m3u8?token=JrLZMb4oeo
+http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/31914/index.m3u8
 
 #EXTINF:-1  tvg-id="no_epg"  tvg-logo="https://streaming-elbrus.su/img/logos/films/kinomenu.png" ,КиноМеню
 #EXTGRP:Фильмы 📽
@@ -373,7 +373,7 @@ http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
 #EXTINF:-1 tvg-shift=0 tvg-name="Киноужас" tvg-id="kinouzhas" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/киноужас_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/киноужас.png",Киноужас
 #EXTGRP:Фильмы 📽
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://195.64.140.147:10043/43
+http://cdntv.online/high/wkb8rh2jd6/509.mpeg
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Кинохит" tvg-id="kinoxit" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/кинохит.png",Кинохит
 #EXTGRP:Фильмы 📽
@@ -393,22 +393,22 @@ http://stitch.teletarget.ru/vintera/movieclassic/index.m3u8?wmsAuthSign=c2VydmVy
 #EXTINF:-1 tvg-shift=0 tvg-name="Комедия" tvg-id="russkaya-komedia" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/комедия_logo.png" tvg-scrlogo="http://only4.tv/ch/1115.png",Комедия
 #EXTGRP:Фильмы 📽
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://195.64.140.147:10092/92
+http://cdntv.online/high/wkb8rh2jd6/510.mpeg
 
 #EXTINF:-1 tvg-name="КОМЕДИИ 24/7" tvg-id="no_epg_cinema" tvg-logo="https://kinowalk.hopto.org/web/image/192/128x128?unique=2026-02-20%2001:57:49.533570&access_token=ddceadcf-536e-4f7e-bada-af7e41a2c1e4",КОМЕДИИ 24/7
 #EXTGRP:Фильмы 📽
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://195.64.140.147:10092/92
+http://cdntv.online/high/wkb8rh2jd6/510.mpeg
 
 #EXTINF:0 tvg-shift=0 tvg-name="Комедийное HD" tvg-id="komedijnoe-hd" tvg-anyquality=0 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/комедийное.png",Комедийное HD
 #EXTGRP:Фильмы 📽
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://s.only4.tv/0120/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/9005/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="Криминальное HD" tvg-id="kriminalnoe-hd" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/криминальное.png" tvg-rec="0",Криминальное
 #EXTGRP:Фильмы 📽
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://s.only4.tv/8841/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/14033/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/кинозал_3.png",Кинозалы 3
 #EXTGRP:Фильмы 📽
@@ -457,11 +457,11 @@ http://kinowalk.hopto.org/skladfilm_live
 
 #EXTINF:0 tvg-shift=0 tvg-name="Любимое HD" tvg-id="nashe-lubimoe-hd" tvg-anyquality=0 tvg-logo="http://epg.one/img2/2509.png",Любимое HD
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/0139/video.m3u8?token=JrLZMb4oeo
+http://9ynqmie5.velstraso.top/iptv/69MMWMTC4WNS7Y/2106/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Любимое кино" tvg-id="lubimoe-kino" tvg-anyquality=1 tvg-logo="https://i.imgur.com/vBR6oX6.png",Любимое кино
 #EXTGRP:Фильмы 📽
-http://195.64.140.147:10091/91
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/722/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Мир Сериала" tvg-id="mir-seriala" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/мир_сериала.png",Мир Сериала
 #EXTGRP:Сериалы 📽
@@ -469,7 +469,7 @@ http://s2.00x00.es/10145/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Мосфильм. Золотая коллекция" tvg-id="mosfilm" tvg-anyquality=1 tvg-logo="https://i.imgur.com/95Y8jb6.png",Мосфильм. Золотая коллекция
 #EXTGRP:Фильмы 📽
-http://178.134.1.158:8081/mosfilm/index.m3u8
+http://mfe01.cliptv.az/dash/TV_3_SDasdqw3qw.ism/playlist.mpd
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Муви ТВ" tvg-id="muvitv" tvg-anyquality=1 tvg-logo="https://iptvx.one/picons/muvitv.png" logo="http://ex.iptvin.ru/pic/2/8ed534ab888879efaf239de23a934c86.png",Муви ТВ [url error]
 #EXTGRP:Фильмы 📽
@@ -493,11 +493,11 @@ http://185.46.16.239:8000/Nickelodeon
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Наш Кинопоказ HD" tvg-id="nash-kinopokaz-hd" tvg-anyquality=1 tvg-logo="https://i.postimg.cc/26985yPh/8dae3f5f756ffabdae4a2e9c9d7e3eb6.png" tvg-scrlogo="http://only4.tv/ch/6209.png",Наш Кинопоказ
 #EXTGRP:Фильмы 📽
-http://uhugktfh.megogo.xyz/iptv/BV4SSQ9PRKF2CW/2434/index.m3u8
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/2434/index.m3u8
 
 #EXTINF:-1 tvg-name="Наше Мужское HD" tvg-id="nashe-muzhskoe-hd" tvg-anyquality=0 tvg-logo="https://iptvx.one/picons/nashe-muzhskoe.png",Наше мужское HD
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6267/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/2440/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="НСТ" tvg-id="nst" tvg-anyquality=1 tvg-logo="https://ct-bank.digitalrussia.tv/files/2023/05/strashnoe-tv_2_.svg",НСТ
 #EXTGRP:Фильмы 📽
@@ -513,27 +513,27 @@ https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Остросюжетное HD" tvg-id="ostrosiuzhetnoe-hd" tvg-anyquality=1 tvg-logo="https://i115.fastpic.org/big/2021/0914/2a/32eb8568fe787d1bcbc620e5b14b732a.png" tvg-scrlogo="https://i.ibb.co/bRwZWt3/0a7313b3457b83f9f8cb43dfcabd3a14.jpg",Остросюжетное
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/0122/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/904/index.m3u8
 
-#EXTINF:-1 tvg-name="Первый ряд" tvg-id="no_epg_cinema" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/первый-ряд.png",Первый ряд
+#EXTINF:-1 tvg-name="Первый ряд" tvg-id="no_epg_cinema" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/первый-ряд.png",Первый ряд [Проф. Работы]
 #EXTGRP:Фильмы 📽
-http://kinowalk.hopto.org/perviryad_live
+http://kinowalk.hopto.org/perviryad_live%20
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Премиальное HD" tvg-id="premialnoe-hd" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/премиальное_logo.png" tvg-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/премиальное.jpg",Премиальное
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/0121/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/10044/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Про Любовь" tvg-id="pro-lyubov" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/про_любовь_logo.png" tvg-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/про_любовь.png",Про Любовь
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6210/video.m3u8?token=JrLZMb4oeo
+http://uhugktfh.megogo.xyz/iptv/BV4SSQ9PRKF2CW/2430/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 channelId="246" tvg-name="Ретро" tvg-id="retro-tv" tvg-anyquality=1 tvg-logo="http://overlay.iptvin.online/epg/PIC/%D0%A0%D0%B5%D1%82%D1%80%D0%BE.png" tvg-scrlogo="http://only4.tv/ch/6263.png",Ретро
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6263/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/2018/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Родное кино" tvg-id="rodnoe-kino" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/родное_кино.png",Родное кино
 #EXTGRP:Фильмы 📽
-http://195.64.140.147:10052/52
+http://185.161.224.211/dash/Rodnoe_Kino_SDqw45yu.ism/playlist.mpd
 
 #EXTINF:0 tvg-name="Романтичное HD" tvg-id="romantichnoe-hd" tvg-anyquality=0 tvg-logo="https://iptvx.one/picons/romantichnoe-hd.png" tvg-rec="3",Романтичное HD
 #EXTGRP:Фильмы 📽
@@ -569,7 +569,7 @@ http://185.46.16.239:8000/Russkiy_Illyuzion
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Сапфир" tvg-id="sapfir" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сапфир.png",Сапфир
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/2011/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/553/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Сити Эдем - КиноАзия" tvg-id="cityedem-kinoazia" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_киноазия_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_киноазия.png",Сити Эдем — КиноАзия
 #EXTGRP:Фильмы 📽
@@ -587,7 +587,7 @@ https://cityeden.catcast.tv/content/41327/index.m3u8?password=
 #EXTGRP:Фильмы 📽
 https://autopilot.catcast.tv/content/38354/index.m3u8?password=promolive
 
-#EXTINF:-1 tvg-shift=0 tvg-name="Сити Эдем - КиноДрама" tvg-id="cityedem-kinodrama" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_КиноДрама_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_КиноДрама.png",Сити Эдем - КиноДрама
+#EXTINF:-1 tvg-shift=0 tvg-name="Сити Эдем - КиноДрама" tvg-id="cityedem-kinodrama" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_КиноДрама_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_КиноДрама.png",Сити Эдем - КиноДрама [Проф. Работы]
 #EXTGRP:Фильмы 📽
 http://s.only4.tv/10801/video.m3u8?token=JrLZMb4oeo
 
@@ -601,21 +601,21 @@ http://185.46.16.239:8000/Fox_HD
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Сити Эдем - КиноМистика" tvg-id="cityedem-kinomist" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_КиноМистика_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_КиноМистика.png",Сити Эдем - КиноМистика [Проф. Работы]
 #EXTGRP:Фильмы 📽
-https://autopilot.catcast.tv/content/40783/index.m3u8?password=loganet
+https://autopilot.catcast.tv/content/40783/index.m3u8
 
-#EXTINF:-1 tvg-shift=0 tvg-name="Сити Эдем - КиноСемья" tvg-id="cityedem-kinosem" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_киносемья_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_киносемья.png",Сити Эдем — КиноСемья [Проф. Работы]
+#EXTINF:-1 tvg-shift=0 tvg-name="Сити Эдем - КиноСемья" tvg-id="cityedem-kinosem" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_киносемья_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_киносемья.png",Сити Эдем — КиноСемья [НЕ Исправен!]
 #EXTGRP:Фильмы 📽
 https://autopilot.catcast.tv/content/38128/index.m3u8?password=promolive
 
-#EXTINF:-1 tvg-shift=0 tvg-name="Сити Эдем - КиноФантастика" tvg-id="cityedem-kinofantastika" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_кинофантастика_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_кинофантастика.png",Сити Эдем — КиноФантастика [Проф. Работы]
+#EXTINF:-1 tvg-shift=0 tvg-name="Сити Эдем - КиноФантастика" tvg-id="cityedem-kinofantastika" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_кинофантастика_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_кинофантастика.png",Сити Эдем — КиноФантастика [НЕ Исправен!]
 #EXTGRP:Фильмы 📽
 https://cityeden.catcast.tv/content/45268/index.m3u8?password=loganet
 
-#EXTINF:-1 tvg-shift=0 tvg-name="Сити Эдем - Теленовелла" tvg-id="cityedem-telenov" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_ТелеНовелла_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_ТелеНовелла.png",Сити Эдем - ТелеНовелла
+#EXTINF:-1 tvg-shift=0 tvg-name="Сити Эдем - Теленовелла" tvg-id="cityedem-telenov" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_ТелеНовелла_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_ТелеНовелла.png",Сити Эдем - ТелеНовелла [Проф. Работы]
 #EXTGRP:Фильмы 📽
-https://autopilot.catcast.tv/content/46209/index.m3u8?password=loganet
+http://autopilot.catcast.tv/content/46209/index.m3u8?password=promolive
 
-#EXTINF:-1 tvg-shift=0 tvg-name="Сити Эдем - КиноЭкшен" tvg-id="cityedem-kinoact" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_КиноЭкшен_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_КиноЭкшен.png",Сити Эдем - КиноЭкшен [Проф. Работы]
+#EXTINF:-1 tvg-shift=0 tvg-name="Сити Эдем - КиноЭкшен" tvg-id="cityedem-kinoact" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_КиноЭкшен_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Сити_Эдем_КиноЭкшен.png",Сити Эдем - КиноЭкшен
 #EXTGRP:Фильмы 📽
 http://cdntv.online/high/kf28bzwndi/1675.m3u8
 
@@ -641,7 +641,7 @@ https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
 
 #EXTINF:0 tvg-name="Страшное HD" tvg-id="strashnoe-hd" tvg-logo="http://epg.one/img2/2857.png" tvg-rec="0",Страшное HD
 #EXTGRP:Фильмы 📽
-http://xxot9n16.megogo.xyz/iptv/T9H75A85UBLDTFZDN74YZ4G6/7247/index.m3u8
+http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/7247/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Телекафе" tvg-id="telekafe" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/телекафе.png",Телекафе
 #EXTGRP:Фильмы 📽;Сериалы 📽
@@ -669,29 +669,29 @@ http://kinowalk.hopto.org/toxa_stream_live
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Феникс+ Кино" tvg-id="feniks-plus-kino" tvg-anyquality=1 logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/феникс_плюс_кино_logo.png" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/феникс_плюс_кино.png",Феникс плюс Кино
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/9657/video.m3u8?token=JrLZMb4oeo
+http://ottlinks.club/hls/kz9fw4s2jx/515.m3u8
 
 #EXTINF:-1 tvg-name="ФИЛЬМЫ&СЕРИАЛЫ_24/7_LIVE" tvg-id="no_epg" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/films_serials.png",ФИЛЬМЫ & СЕРИАЛЫ 24/7 LIVE [НЕ Исправен!]
 #EXTGRP:Фильмы 📽
 http://kinowalk.hopto.org/films_serials_24_7_live_live
 
-#EXTINF:-1 tvg-name="Фильмоскоп" tvg-id="no_epg_cinema" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/фильмоскоп.png",Фильмоскоп
+#EXTINF:-1 tvg-name="Фильмоскоп" tvg-id="no_epg_cinema" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/фильмоскоп.png",Фильмоскоп [Проф. Работы]
 #EXTGRP:Фильмы 📽
 http://kinowalk.hopto.org/filmscope_live
 
-#EXTINF:-1 tvg-shift=0 tvg-name="Хит" tvg-id="khit" tvg-anyquality=0 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/ХитHD.png",Хит
+#EXTINF:-1 tvg-shift=0 tvg-name="Хит" tvg-id="khit" tvg-anyquality=0 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/ХитHD.png",Хит [Проф. Работы]
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6212/video.m3u8?token=JrLZMb4oeo
+http://ottlinks.club/hls/kz9fw4s2jx/1025.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Хит HD" tvg-id="khit-hd" tvg-anyquality=0 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/ХитHD.png",Хит HD
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6212/video.m3u8?token=JrLZMb4oeo
+http://ottlinks.club/hls/kz9fw4s2jx/1025.m3u8
 
 #EXTINF:-1 channelId="229" tvg-shift=-3 tvg-name="Шокирующее HD" tvg-id="shokiruyushchee-hd" tvg-anyquality=0 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/шокирующее_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/шокирующее.png",Шокирующее HD
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/0119/video.m3u8?token=JrLZMb4oeo
+http://ottlinks.club/hls/kz9fw4s2jx/905.m3u8
 
-#EXTINF:-1 tvg-name="Эквилибриум" tvg-id="no_epg_cinema" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/equilibrium.jpg",Эквилибриум [Проф. Работы]
+#EXTINF:-1 tvg-name="Эквилибриум" tvg-id="no_epg_cinema" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/equilibrium.jpg",Эквилибриум
 #EXTGRP:Фильмы 📽
 http://kinowalk.hopto.org/equilibrium_live
 
@@ -701,7 +701,7 @@ http://kinowalk.hopto.org/equilibrium_live
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Amedia 1" tvg-id="amedia1" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/amedia_1_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/amedia_1.png",Amedia 1
 #EXTGRP:Фильмы 📽
-http://195.64.140.147:10059/59
+http://85.117.61.84/amedia1/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Amedia 2" tvg-id="amedia2" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/amedia_2_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/Amedia_2.png",Amedia 2
 #EXTGRP:Фильмы 📽
@@ -713,7 +713,7 @@ https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Amedia Premium" tvg-id="amedia-premium" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/amedia_premium_hd.png",Amedia Premium
 #EXTGRP:Фильмы 📽
-http://195.64.140.147:10062/62
+http://85.117.61.97:8000/play/a013/index.m3u8
 
 #EXTINF:-1 tvg-name="АPRICUS live" tvg-id="no_epg_cinema" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/apricus-live.png",АPRICUS live [no 24/7]
 #EXTGRP:Фильмы 📽
@@ -729,7 +729,7 @@ http://kinowalk.hopto.org/baragozz_tv_live
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU Сваты" tvg-id="bcu-svaty" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_сваты_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_сваты.png",BCU Сваты
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6641/video.m3u8?token=JrLZMb4oeo
+http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/11047/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU СССР" tvg-id="bcu-sssr" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_ссср_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_ссср.png",BCU СССР
 #EXTGRP:Фильмы 📽
@@ -737,45 +737,45 @@ http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/11026/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU Action HD" tvg-id="bcu-action" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_action_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_action.png",BCU Action
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6274/video.m3u8?token=JrLZMb4oeo
+https://live.uspeh.my/8481/video.m3u8?token=p38CeA56C8wzWCm3
 
-#EXTINF:0 tvg-shift=0 tvg-name="BCU Catastrophe HD" tvg-id="bcu-catastrophe" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_catastrophe_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_catastrophe.png",BCU Catastrophe [Проф. Работы]
+#EXTINF:0 tvg-shift=0 tvg-name="BCU Catastrophe HD" tvg-id="bcu-catastrophe" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_catastrophe_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_catastrophe.png",BCU Catastrophe
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6275/video.m3u8?token=JrLZMb4oeo
+https://live.uspeh.my/8877/video.m3u8?token=p38CeA56C8wzWCm3
 
-#EXTINF:0 tvg-shift=0 tvg-name="BCU Charm HD" tvg-id="bcu-charm" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_charm_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_charm.png" tvg-rec="0",BCU Charm [Проф. Работы]
+#EXTINF:0 tvg-shift=0 tvg-name="BCU Charm HD" tvg-id="bcu-charm" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_charm_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_charm.png" tvg-rec="0",BCU Charm
 #EXTGRP:Фильмы 📽
 http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd-NZXVzxn-5nG-V_i8HN8fOQMpWWAypGIaSIwHOmWkl86tseQ7H6NPobOIPoDwlryg
 
-#EXTINF:0 tvg-shift=0 tvg-name="BCU Cinema HD" tvg-id="bcu-cinema" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_cinema_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_cinema.png",BCU Cinema
+#EXTINF:0 tvg-shift=0 tvg-name="BCU Cinema HD" tvg-id="bcu-cinema" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_cinema_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_cinema.png",BCU Cinema [ПТ 🖐]
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6276/video.m3u8?token=JrLZMb4oeo
+https://live.uspeh.my/8891/video.m3u8?token=p38CeA56C8wzWCm3
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU Cinema+ HD" tvg-id="bcu-cinemaplus" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_cinema_плюс_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_cinema_плюс.png",BCU Cinema+
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6310/video.m3u8?token=JrLZMb4oeo
+http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/11030/index.m3u8
 
-#EXTINF:0 tvg-shift=0 tvg-name="BCU Comedy HD" tvg-id="bcu-comedy" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_comedy_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_comedy.png",BCU Comedy [Проф. Работы]
+#EXTINF:0 tvg-shift=0 tvg-name="BCU Comedy HD" tvg-id="bcu-comedy" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_comedy_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_comedy.png",BCU Comedy
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6277/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/15026/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU Criminal HD" tvg-id="bcu-criminal" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_criminal_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_criminal.png",BCU Criminal
 #EXTGRP:Фильмы 📽
-http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/11048/index.m3u8
+https://live.uspeh.my/8890/video.m3u8?token=p38CeA56C8wzWCm3
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU Fantastic HD" tvg-id="bcu-fantastic" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_fantastic_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_fantastic.png",BCU Fantastic
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6278/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/11032/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU FilMystic HD" tvg-id="bcu-filmystic" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_filmystic_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_filmystic.png",BCU FilMystic
 #EXTGRP:Фильмы 📽
-http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd-NZXVzxn-5nG-V_i8HN8fO_lDqxvV7vpIsGbHf3RGd_3--e_QFrRTRcUVy_aCZCkI
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/11033/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU History HD" tvg-id="bcu-history" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_history_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_history.png",BCU History
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6279/video.m3u8?token=JrLZMb4oeo
+http://uhugktfh.megogo.xyz/iptv/BV4SSQ9PRKF2CW/11034/index.m3u8
 
-#EXTINF:0 tvg-shift=0 tvg-name="BCU Kinorating HD" tvg-id="bcu-kinorating" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_kinorating_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_kinorating.png",BCU Kinorating
+#EXTINF:0 tvg-shift=0 tvg-name="BCU Kinorating HD" tvg-id="bcu-kinorating" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_kinorating_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_kinorating.png",BCU Kinorating [Проф. Работы]
 #EXTGRP:Фильмы 📽
 http://uhugktfh.megogo.xyz/iptv/BV4SSQ9PRKF2CW/11037/index.m3u8
 
@@ -789,35 +789,35 @@ http://uhugktfh.megogo.xyz/iptv/BV4SSQ9PRKF2CW/11039/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU Premiere 1 HD" tvg-id="bcu-kinozal-prem-1" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_premiere_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_premiere_1.png",BCU Premiere 1
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6286/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/11015/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU Premiere 2 HD" tvg-id="bcu-kinozal-prem-2" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_premiere_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_premiere_2.png",BCU Premiere 2
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6287/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/11016/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU Premiere 3 HD" tvg-id="bcu-kinozal-prem-3" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_premiere_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_premiere_3.png",BCU Premiere 3
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6288/video.m3u8?token=JrLZMb4oeo
+http://xxot9n16.megogo.xyz/iptv/T9H75A85UBLDTFZDN74YZ4G6/11017/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU Romantic HD" tvg-id="bcu-romantic" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_romantic_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_romantic.png",BCU Romantic
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6283/video.m3u8?token=JrLZMb4oeo
+http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/11040/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU RUSerial HD" tvg-id="bcu-ruserial" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_ruserial_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_ruserial.png",BCU RuSerial HD
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6292/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/11046/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU Russian HD" tvg-id="bcu-russian" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_russian_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_russian.png",BCU Russian
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6284/video.m3u8?token=JrLZMb4oeo
+http://xbujw5ry.megogo.xyz/iptv/AUEE8M23ZRE6UP/11041/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU Stars HD" tvg-id="bcu-stars" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_stars_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_stars.png",BCU Stars
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6311/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/11044/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU Ultra 4K" tvg-id="bcu-ultra4k" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_ultra_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_ultra.png",BCU Ultra
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6322/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/11045/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BCU VHS HD" tvg-id="bcu-vhs" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_vhs_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bcu_vhs.png",BCU VHS
 #EXTGRP:Фильмы 📽;VHS 📼
@@ -831,17 +831,17 @@ http://kinowalk.hopto.org/blockbusterstime_live
 #EXTGRP:Фильмы 📽
 http://185.121.1.163:8083/Bollywood/index.m3u8
 
-#EXTINF:-1 tvg-shift=0 tvg-name="Bolt Россия" tvg-id="bolt-ru" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bolt.png",Bolt Россия [Проф. Работы]
+#EXTINF:-1 tvg-shift=0 tvg-name="Bolt Россия" tvg-id="bolt-ru" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/bolt.png",Bolt Россия [НЕ Исправен!]
 #EXTGRP:Фильмы 📽
 http://b1d98e28.amazzin.pw/iptv/CN5Y444G9H77QSKXU2V6SEW7/6322/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Cyber" tvg-id="box-cyber" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6834.png",BOX Cyber
 #EXTGRP:Фильмы 📽
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/19421/index.m3u8
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19421/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Fantasy" tvg-id="box-fantasy" tvg-anyquality=1 tvg-logo="http://epg.one/img2/7490.png",BOX Fantasy
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8731/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/20156/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Franchise" tvg-id="box-franchise" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6696.png",BOX Franchise
 #EXTGRP:Фильмы 📽
@@ -849,47 +849,47 @@ http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/19274/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Game" tvg-id="box-game" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6704.png",BOX Game
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8719/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19284/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Gangster" tvg-id="box-gangster" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6699.png",BOX Gangster
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8712/video.m3u8?token=JrLZMb4oeo
+https://live.uspeh.my/8985/video.m3u8?token=p38CeA56C8wzWCm3
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Ghost" tvg-id="box-ghost" tvg-anyquality=1 tvg-logo="http://epg.one/img2/7488.png",BOX Ghost
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8729/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/20154/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Hybrid" tvg-id="box-hybrid" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6697.png",BOX Hybrid
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8710/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19275/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Mayday" tvg-id="box-myday" tvg-anyquality=1 tvg-logo="http://epg.one/img2/7493.png",BOX Mayday
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8735/video.m3u8?token=JrLZMb4oeo
+https://live.uspeh.my/8434/video.m3u8?token=p38CeA56C8wzWCm3
 
-#EXTINF:0 tvg-shift=0 tvg-name="BOX Memory" tvg-id="box-memory" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6701.png",BOX Memory
+#EXTINF:0 tvg-shift=0 tvg-name="BOX Memory" tvg-id="box-memory" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6701.png",BOX Memory [Проф. Работы]
 #EXTGRP:Фильмы 📽
 http://s.only4.tv/8714/video.m3u8?token=JrLZMb4oeo
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX M.Serial" tvg-id="box-m-serial" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6702.png",BOX M.Serial
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8715/video.m3u8?token=JrLZMb4oeo
+http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/19280/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Oscar" tvg-id="box-oscar" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6700.png",BOX Oscar
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8713/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19278/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Relax 4K" tvg-id="box-relax" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6708.png",BOX Relax
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8718/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19283/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Remast 4K" tvg-id="box-remast-4k" tvg-anyquality=1 tvg-logo="http://epg.one/img2/7492.png",BOX Remast
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8734/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/20158/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Serial HD" tvg-id="box-serial" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6703.png",BOX Serial
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8716/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19281/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Spy HD" tvg-id="box-spy" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6705.png",BOX Spy
 #EXTGRP:Фильмы 📽
@@ -897,17 +897,17 @@ http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/19285/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Western HD" tvg-id="box-western" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6832.png",BOX Western
 #EXTGRP:Фильмы 📽
-http://xxot9n16.megogo.xyz/iptv/T9H75A85UBLDTFZDN74YZ4G6/19419/index.m3u8
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19419/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="BOX Zombie HD" tvg-id="box-zombie" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6833.png",BOX Zombie
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8723/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19420/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://i.ibb.co/2YZSLqgJ/image-4.png",CherTV Заруба + KinoMix [no 24/7]
 #EXTGRP:Фильмы 📽
 http://kinowalk.hopto.org/dak3767_live
 
-#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://kinowalk.hopto.org/web/image/198/128x128?unique=2026-02-21%2020:43:54.719669&access_token=d72013c7-a66f-4533-b976-2972f914ad73",ChowAmigo [no 24/7]
+#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://kinowalk.hopto.org/web/image/198/128x128?unique=2026-02-21%2020:43:54.719669&access_token=d72013c7-a66f-4533-b976-2972f914ad73",ChowAmigo
 #EXTGRP:Фильмы 📽
 http://kinowalk.hopto.org/chowamigo_live
 
@@ -937,11 +937,11 @@ http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/11010/index.m3u8
 
 #EXTINF:0 tvg-name="CineMan Marvel" tvg-id="cineman-marvel" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/cineman_marvel.png",CineMan Marvel
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6841/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/11009/index.m3u8
 
 #EXTINF:0 tvg-name="CineMan MiniSeries" tvg-id="cineman-miniseries" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/cineman_miniseries.png",CineMan MiniSeries
 #EXTGRP:Фильмы 📽
-http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/19437/index.m3u8
+http://ottlinks.club/hls/kz9fw4s2jx/1413.m3u8
 
 #EXTINF:0 tvg-name="CineMan VHS" tvg-id="cineman-vhs" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/cineman_vhs.png",CineMan VHS
 #EXTGRP:Фильмы 📽;VHS 📼
@@ -957,19 +957,19 @@ https://tinyurl.com/aleks-u-romki-47/16152/index.m3u8
 
 #EXTINF:-1 tvg-name="C-Live HD" tvg-id="c-live" tvg-logo="https://iptvx.one/picons/c-live.png",Citrus Live
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8253/video.m3u8?token=JrLZMb4oeo
+http://xbujw5ry.megogo.xyz/iptv/AUEE8M23ZRE6UP/19436/index.m3u8
 
 #EXTINF:-1 tvg-name="C-History" tvg-id="c-history" tvg-logo="https://iptvx.one/picons/c-history.png",Citrus History
 #EXTGRP:Фильмы 📽
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/18139/index.m3u8
+http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/18139/index.m3u8
 
 #EXTINF:-1 tvg-name="C-Marvel" tvg-id="c-marvel" tvg-logo="https://iptvx.one/picons/c-marvel.png",Citrus Marvel
 #EXTGRP:Фильмы 📽
 http://xbujw5ry.megogo.xyz/iptv/AUEE8M23ZRE6UP/16051/index.m3u8
 
-#EXTINF:-1 tvg-name="DetectiveJam" tvg-id="detectivejam" tvg-logo="http://tv.kubtel.ru/tv_icon/detective-jam.png",DetectiveJam [ПТ 🖐]
+#EXTINF:-1 tvg-name="DetectiveJam" tvg-id="detectivejam" tvg-logo="http://tv.kubtel.ru/tv_icon/detective-jam.png",DetectiveJam
 #EXTGRP:Фильмы 📽
-http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd9ssyKJuQoiDQFde-j43g82zXaR3Ciz35fna4MJjDWQ4E6fB47jl__ccnxqEpvqFFs
+http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/20209/index.m3u8
 
 #EXTINF:-1 tvg-name="DimponHD" tvg-id="no_epg_cinema" tvg-logo="https://kinowalk.hopto.org/web/image/128/128x128?unique=2026-02-20%2001:57:49.533570&access_token=e9fa9465-b97c-4a84-ae98-6ae20f110833",DimponHD [No 24/7] [НЕ Исправен!]
 #EXTGRP:Фильмы 📽
@@ -997,7 +997,7 @@ http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/17067/index.m3u8
 
 #EXTINF:-1 tvg-name="Eye Frozen" tvg-id="eye-frozen" tvg-logo="https://iptvx.one/picons/eye-frozen.png",Eye Frozen
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8204/video.m3u8?token=JrLZMb4oeo
+http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/17066/index.m3u8
 
 #EXTINF:-1 tvg-name="Eye Oscar" tvg-id="eye-oscar" tvg-logo="https://iptvx.one/picons/eye-oscar.png",Eye Oscar
 #EXTGRP:Фильмы 📽
@@ -1005,7 +1005,7 @@ http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/17065/index.m3u8
 
 #EXTINF:-1 tvg-name="Eye Media" tvg-id="eye-media" tvg-logo="https://iptvx.one/picons/eye-media.png",Eye Media
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8202/video.m3u8?token=JrLZMb4oeo
+http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/17064/index.m3u8
 
 #EXTINF:-1 tvg-name="FAN" tvg-id="fanhd" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/fan.png",FAN
 #EXTGRP:Фильмы 📽
@@ -1045,11 +1045,11 @@ http://xxot9n16.megogo.xyz/iptv/T9H75A85UBLDTFZDN74YZ4G6/19291/index.m3u8
 
 #EXTINF:-1 tvg-name="Fresh Fantastic" tvg-id="fresh-fantastic" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/fresh_fantastic.png",Fresh Fantastic
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8076/video.m3u8?token=JrLZMb4oeo
+http://cdntv.online/high/jzpmkib8excw/1985.m3u8
 
 #EXTINF:-1 tvg-name="Fresh Horror" tvg-id="fresh-horror" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/fresh_horror.png",Fresh Horror
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8078/video.m3u8?token=JrLZMb4oeo
+http://9ynqmie5.velstraso.top/iptv/69MMWMTC4WNS7Y/19296/index.m3u8
 
 #EXTINF:-1 tvg-name="Fresh Premiere" tvg-id="fresh-premiere" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/fresh_premiere.png",Fresh Premiere
 #EXTGRP:Фильмы 📽
@@ -1057,15 +1057,15 @@ http://cdntv.online/high/wkb8rh2jd6/1989.mpeg
 
 #EXTINF:-1 tvg-name="Fresh Rating" tvg-id="fresh-rating" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/fresh_rating.png",Fresh Rating
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8074/video.m3u8?token=JrLZMb4oeo
+http://cdntv.online/high/jzpmkib8excw/1987.m3u8
 
 #EXTINF:-1 tvg-name="Fresh Romantic" tvg-id="fresh-romatic" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/fresh_romantic.png",Fresh Romantic
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8080/video.m3u8?token=JrLZMb4oeo
+http://ottlinks.club/hls/kz9fw4s2jx/1995.m3u8
 
 #EXTINF:-1 tvg-name="Fresh Russian" tvg-id="fresh-russian" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/fresh_russian.png",Fresh Russian
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8081/video.m3u8?token=JrLZMb4oeo
+http://cdntv.online/high/jzpmkib8excw/1996.m3u8
 
 #EXTINF:-1 tvg-name="Fresh Series" tvg-id="fresh-series" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/fresh_series.png",Fresh Series
 #EXTGRP:Сериалы 📽
@@ -1073,15 +1073,15 @@ http://cdntv.online/high/wkb8rh2jd6/1984.mpeg
 
 #EXTINF:-1 tvg-name="Fresh Thriller" tvg-id="fresh-thriller" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/fresh_thriller.png",Fresh Thriller
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/8082/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19300/index.m3u8
 
 #EXTINF:-1 tvg-name="Fresh VHS" tvg-id="fresh-vhs" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/fresh_vhs.png",Fresh VHS
 #EXTGRP:Фильмы 📽;VHS 📼
-http://s.only4.tv/8075/video.m3u8?token=JrLZMb4oeo
+http://ottlinks.club/hls/kz9fw4s2jx/1986.m3u8
 
 #EXTINF:-1 tvg-name="FX Life" tvg-id="foxlife" tvg-logo="https://i.postimg.cc/PJwj2PSy/336aff5412117510b0a0ed6e19d2d5cf.png" tvg-scrlogo="https://i.postimg.cc/6622DcSj/58b4442a64428411b86caa3a01a35ab0.png",FX Life
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/0207/video.m3u8?token=JrLZMb4oeo
+http://ottlinks.club/hls/kz9fw4s2jx/93.m3u8
 
 #EXTINF:-1 tvg-name="Hollywood" tvg-id="hollywood" tvg-anyquality=0 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/HollywoodHD.png",Hollywood
 #EXTGRP:Фильмы 📽
@@ -1103,21 +1103,21 @@ http://kinowalk.hopto.org/boh_music_live
 #EXTGRP:Фильмы 📽
 https://rpn3.bozztv.com/dvrfl07/ushba64/index.m3u8
 
-#EXTINF:-1 tvg-shift=0 tvg-name="KinoBar" tvg-id="no_epg_cinema" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/kinobar.png",KinoBar
+#EXTINF:-1 tvg-shift=0 tvg-name="KinoBar" tvg-id="no_epg_cinema" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/kinobar.png",KinoBar [Проф. Работы]
 #EXTGRP:Фильмы 📽
 rtmp://vkvsd267.okcdn.ru/playback/11865043512184?stkn=p0OaO5TQj0hmPh-enAH6jwik4eAW-hSWqeUavrF42cOWe1NwiqXtzfBm7xzkYNBMGpm9hvJiH37E&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Kino24" tvg-id="kino-24" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/kino_24.png" tvg-scrlogo="https://i.imgur.com/QAdDARF.png",Kino24
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/9405/video.m3u8?token=JrLZMb4oeo
+http://stream-tv-digital.hf.space/channel/886.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Kinojam 1" tvg-id="kinojam1" tvg-anyquality=1 tvg-logo="https://i.imgur.com/6HQFM4m.png",KinoJam 1
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6509/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/7260/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Kinojam 2" tvg-id="kinojam2" tvg-anyquality=1 tvg-logo="http://tv.kubtel.ru/tv_icon/kino-jam-2.png" ,KinoJam 2
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/6510/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/7261/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Kino Mix" tvg-id="no_epg_cinema" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/kino_mix.png",Kino Mix
 #EXTGRP:Фильмы 📽
@@ -1141,11 +1141,11 @@ http://kinowalk.hopto.org/kycman_live
 
 #EXTINF:0 tvg-shift=0 tvg-name="Liberty Индия" tvg-id="liberty-india" tvg-anyquality=1 tvg-logo="http://epg.one/img2/6340.png",Liberty Индия
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/9482/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/18160/index.m3u8
 
 #EXTINF:0 tvg-rec="0" tvg-name="Liberty Ужасы 4K" tvg-id="liberty-uzhasy" tvg-logo="https://iptvx.one/picons/liberty-uzhasy.png",Liberty Ужасы 4K
 #EXTGRP:Фильмы 📽
-http://s.only4.tv/9495/video.m3u8?token=JrLZMb4oeo
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/15088/index.m3u8
 
 #EXTINF:-1 tvg-shift=0 tvg-name="Livetv" tvg-id="no_epg_cinema" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/livetv_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/livetv.png",Livetv
 #EXTGRP:Фильмы 📽
@@ -1227,7 +1227,7 @@ http://s.only4.tv/8213/video.m3u8?token=JrLZMb4oeo
 #EXTGRP:Фильмы 📽
 http://s.only4.tv/8214/video.m3u8?token=JrLZMb4oeo
 
-#EXTINF:-1 tvg-name="NeoVision TV" tvg-id="no_epg_cinema" tvg-logo="https://kinowalk.hopto.org/web/image/312/128x128?unique=2026-06-15%2010:11:36.264054&access_token=effa622b-b844-48ae-9516-9528a9f1410c",NeoVision TV [no 24/7]
+#EXTINF:-1 tvg-name="NeoVision TV" tvg-id="no_epg_cinema" tvg-logo="https://kinowalk.hopto.org/web/image/312/128x128?unique=2026-06-15%2010:11:36.264054&access_token=effa622b-b844-48ae-9516-9528a9f1410c",NeoVision TV [Проф. Работы]
 #EXTGRP:Фильмы 📽
 http://kinowalk.hopto.org/neovisiontv_live
 
@@ -1265,7 +1265,7 @@ http://s.only4.tv/6500/video.m3u8?token=JrLZMb4oeo
 
 #EXTINF:0 tvg-shift=0 tvg-name="USSR HD" tvg-id="ussr-premieregroup" tvg-anyquality=0 tvg-logo="http://epg.one/img2/4727.png" tvg-rec="7",PG USSR HD
 #EXTGRP:Фильмы 📽
-http://xxot9n16.megogo.xyz/iptv/T9H75A85UBLDTFZDN74YZ4G6/11102/index.m3u8
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/11102/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="Victory HD" tvg-id="victory-hd" tvg-anyquality=0 tvg-logo="http://epg.one/img2/4722.png" tvg-rec="7",PG Victory HD
 #EXTGRP:Фильмы 📽
@@ -1279,7 +1279,7 @@ http://s.only4.tv/7198/video.m3u8?token=JrLZMb4oeo
 #EXTGRP:Фильмы 📽
 http://s.only4.tv/7665/video.m3u8?token=JrLZMb4oeo
 
-#EXTINF:-1 tvg-shift=0 tvg-name="PRO100" tvg-id="pro100" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/pro100_tv.png",Pro100 TV [НЕ Исправен!]
+#EXTINF:-1 tvg-shift=0 tvg-name="PRO100" tvg-id="pro100" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/pro100_tv.png",Pro100 TV
 #EXTGRP:Фильмы 📽
 http://stream-tv-digital.hf.space/channel/885.m3u8
 
@@ -1303,9 +1303,9 @@ https://fl1003.bozztv.com/ushba-rvision/tracks-v1a1/mono.m3u8
 #EXTGRP:Фильмы 📽
 http://91.205.196.7:8000/play/a03j
 
-#EXTINF:-1 tvg-id="saga-tv" tvg-name="Saga TV" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/saga_tv_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/saga_tv.png",Saga TV [НЕ Исправен!]
+#EXTINF:-1 tvg-id="saga-tv" tvg-name="Saga TV" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/saga_tv_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/saga_tv.png",Saga TV
 #EXTGRP:Фильмы 📽
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/32103/index.m3u8
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/32103/index.m3u8
 
 #EXTINF:-1 tvg-name="ScripachTV" tvg-id="no_epg_cinema" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/scripach.png",ScripachTV
 #EXTGRP:Фильмы 📽
@@ -1409,7 +1409,7 @@ http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/10075/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="VF Военные" tvg-id="vf-voennye" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/4665.png" tvg-rec="7",VF Военные
 #EXTGRP:Фильмы 📽
-http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd-NZXVzxn-5nG-V_i8HN8fO0QuLkMhGXYevZ0ofsQkLEyM57e3oUiOMEkrj2pP8fwI
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/10082/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="VF Гарри Поттер" tvg-id="vf-garipoter" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/7276.png" tvg-rec="0",VF Гарри Поттер
 #EXTGRP:Фильмы 📽
@@ -1425,7 +1425,7 @@ http://uhugktfh.megogo.xyz/iptv/BV4SSQ9PRKF2CW/13090/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="VF История" tvg-id="vf-istorya" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/5204.png" tvg-rec="0",VF История
 #EXTGRP:Фильмы 📽
-http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/13091/index.m3u8
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/13091/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="VF Игра престолов" tvg-id="vf-igraprestolov" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/6323.png" tvg-rec="0",VF Игра престолов
 #EXTGRP:Сериалы 📽
@@ -1433,7 +1433,7 @@ http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/18119/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="VF Катастрофы" tvg-id="vf-katastrofy" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/4666.png" tvg-rec="7",VF Катастрофы
 #EXTGRP:Фильмы 📽
-http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd-NZXVzxn-5nG-V_i8HN8fOBISPdxfGTYHVKg8GHPT72qfNni9O_ZbIaZxSQOBmwqU
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/10080/index.m3u8
 
 #EXTINF:0 tvg-shift=0 tvg-name="VF Кино 4K" tvg-id="vf-kino4k" tvg-anyquality=1 tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/4804.png" tvg-rec="0",VF Кино 4K
 #EXTGRP:Фильмы 📽
@@ -1519,7 +1519,7 @@ http://xxot9n16.megogo.xyz/iptv/T9H75A85UBLDTFZDN74YZ4G6/11120/index.m3u8
 #EXTGRP:Фильмы 📽
 http://xbujw5ry.megogo.xyz/iptv/AUEE8M23ZRE6UP/15010/index.m3u8
 
-#EXTINF:0 tvg-name="VF Family" tvg-id="vf-family" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/4595.png" tvg-rec="7",VF Family [Проф. Работы]
+#EXTINF:0 tvg-name="VF Family" tvg-id="vf-family" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/4595.png" tvg-rec="7",VF Family
 #EXTGRP:Фильмы 📽
 http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd-NZXVzxn-5nG-V_i8HN8fOZMUzLzhR2nN5J11pPSBws_S7iO9PHNwgKpfSRd7pVKo
 
@@ -1549,7 +1549,7 @@ http://xbujw5ry.megogo.xyz/iptv/AUEE8M23ZRE6UP/10007/index.m3u8
 
 #EXTINF:0 tvg-name="VF Netflix" tvg-id="vf-netflx" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/6823.png" tvg-rec="0",VF Netflix
 #EXTGRP:Фильмы 📽
-http://xbujw5ry.megogo.xyz/iptv/AUEE8M23ZRE6UP/19427/index.m3u8
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19427/index.m3u8
 
 #EXTINF:0 tvg-name="VF Premiere" tvg-id="vf-premiere" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/4645.png" tvg-rec="7",VF Premiere
 #EXTGRP:Фильмы 📽
@@ -1587,11 +1587,11 @@ http://xbujw5ry.megogo.xyz/iptv/AUEE8M23ZRE6UP/31925/index.m3u8
 #EXTGRP:Фильмы 📽;VHS 📼;Сериалы
 http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/31931/index.m3u8
 
-#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vhs_forever.png",VHS Forever [Проф. Работы]
+#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vhs_forever.png",VHS Forever
 #EXTGRP:Фильмы 📽;VHS 📼
 http://kinowalk.hopto.org/vhs-forever_live
 
-#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://kinowalk.hopto.org/web/image/229/128x128?unique=2026-02-27%2000:42:39.447034&access_token=5669e3ab-5c82-4751-8438-03a8e7706ad8",VHS Power [no 24/7]
+#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://kinowalk.hopto.org/web/image/229/128x128?unique=2026-02-27%2000:42:39.447034&access_token=5669e3ab-5c82-4751-8438-03a8e7706ad8",VHS Power [Проф. Работы]
 #EXTGRP:Фильмы 📽;VHS 📼
 http://kinowalk.hopto.org/noir_live
 
@@ -1701,7 +1701,7 @@ http://85.117.37.43/red/index.m3u8
 
 #EXTINF:-1 tvg-name=".sci-fi" tvg-id="sony-scifi" tvg-logo="https://sun9-78.userapi.com/impg/dGg6K2StpsZ1Ykyc9aMjuu2FKztjFM4lyO1kkw/nHuvTpKnLhU.jpg?size=856x856&quality=95&sign=f88df9de40b28dbec8b1037a695ac7a7&type=album",.Sci-fi
 #EXTGRP:Фильмы 📽
-http://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
+https://live.uspeh.my/8115/video.m3u8?token=p38CeA56C8wzWCm3
 
 #EXTINF:-1 tvg-name="312 Кино" tvg-id="312-kino" tvg-logo="http://312tv.kg/pic/thumb.png",312 Kino [НЕ Исправен!]
 #EXTGRP:Фильмы 📽
@@ -1715,7 +1715,7 @@ http://176.126.166.43:1935/live/312kino/playlist.m3u8
 #EXTINF:-1 tvg-name="В гостях у сказки" tvg-id="v-gostiax-u-skazki" tvg-logo="https://i.imgur.com/jNJkLHl.png",В гостях у сказки
 #EXTGRP:Мультфильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://cdntv.online/high/wkb8rh2jd6/484.mpeg
+http://s.only4.tv/425/video.m3u8?token=JrLZMb4oeo
 
 #EXTINF:-1 adult="1" tvg-name="Гриффины" tvg-id="no_epg_mult" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/гриффины.png",Гриффины
 #EXTGRP:Мультstream
@@ -1734,10 +1734,10 @@ http://s.only4.tv/8599/video.m3u8?token=JrLZMb4oeo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
 http://uhugktfh.megogo.xyz/iptv/BV4SSQ9PRKF2CW/2098/index.m3u8
 
-#EXTINF:-1 tvg-name="Канал Disney Онлайн" tvg-id="no_epg_mult" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/disney_xd.png",Канал Disney Онлайн [Проф. Работы]
+#EXTINF:-1 tvg-name="Канал Disney Онлайн" tvg-id="no_epg_mult" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/disney_xd.png",Канал Disney Онлайн
 #EXTGRP:Мультфильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://kinowalk.hopto.org/kanaldisneyonline_live
+http://185.227.34.179:8080/disney-xd/index.m3u8
 
 #EXTINF:-1 tvg-name="Киномульт" tvg-id="kinomult" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/киномульт.png",Киномульт
 #EXTGRP:Мультфильмы
@@ -1771,12 +1771,12 @@ http://cdntv.online/high/kf28bzwndi/157.m3u8
 #EXTINF:-1 tvg-name="Мультиландия" tvg-id="multimania" tvg-logo="https://i.imgur.com/ccwijY0.png",Мультиландия
 #EXTGRP:Мультфильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-https://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
+http://s.only4.tv/428/video.m3u8?token=JrLZMb4oeo
 
 #EXTINF:0 tvg-name="Мульт и Музыка" tvg-id="multimuzyka" tvg-logo="http://epg.one/img2/284.png" tvg-rec="7",Мульт и музыка
 #EXTGRP:Детские
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://195.64.140.147:10134/134
+http://cdntv.online/high/wkb8rh2jd6/158.mpeg
 
 #EXTINF:-1 tvg-name="Мульт Развивайка" tvg-id="no_epg_mult" tvg-logo="https://sun1-19.userapi.com/impg/t0bwliJ7nRQJP-j6bTQKm-KK1FT50dfhjDIS9A/5CDu9oDP4NI.jpg?size=320x180&quality=95&sign=57e4523e95e2cb84862f2f68e0ab6302&c_uniq_tag=hs6dVs-m1Om6oqEPgIKtIT552BtLOoKnbVqgLHaY7og&type=video_thumb",Мульт Развивайка
 #EXTGRP:Детские
@@ -1800,7 +1800,7 @@ rtmp://vkvsd228.okcdn.ru/playback/10137229994917?stkn=uF-qcmEstFzJRTk2k_pZQ1gq2M
 #EXTINF:-1 tvg-name="Рыжий" tvg-id="ryzhy" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/рыжий.png",Рыжий
 #EXTGRP:Мультфильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
-http://cdntv.online/high/wkb8rh2jd6/161.mpeg
+http://s.only4.tv/8418/video.m3u8?token=JrLZMb4oeo
 
 #EXTINF:-1 tvg-name="Смайлик ТВ" tvg-id="smaylik-tv" tvg-logo="https://static.tildacdn.com/tild3936-3138-4234-b536-326531343933/-_13x.png",Смайл ТВ
 #EXTGRP:Мультфильмы
@@ -1842,7 +1842,7 @@ https://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
 http://109.94.1.3:8080/132/index.m3u8
 
-#EXTINF:0 tvg-name="ТипТоп" tvg-id="tiptop" tvg-logo="http://epg.one/img2/7596.png" tvg-rec="0",ТипТоп [Проф. Работы]
+#EXTINF:0 tvg-name="ТипТоп" tvg-id="tiptop" tvg-logo="http://epg.one/img2/7596.png" tvg-rec="0",ТипТоп
 #EXTGRP:Мультфильмы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; MSIE 9.0; Windows Phone OS 7.5; Trident/5.0; IEMobile/9.0; Xbox)
 http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd-NZXVzxn-5nG-V_i8HN8fOf4sdAP1YJF5EnGmCXLHfamuUf5tVHZTqV1CUCK0dKr0
@@ -1917,7 +1917,7 @@ http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/11002/index.m3u8
 #EXTGRP:Мультфильмы
 http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/11001/index.m3u8
 
-#EXTINF:-1 tvg-name="C-Cartoon" tvg-id="c-cartoon" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/citrus_cartoon.png",Citrus Cartoon [Проф. Работы]
+#EXTINF:-1 tvg-name="C-Cartoon" tvg-id="c-cartoon" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/citrus_cartoon.png",Citrus Cartoon
 #EXTGRP:Мультфильмы
 http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd-NZXVzxn-5nG-V_i8HN8fO1DmT1cuxFWDt5qE5T-32cXF0h-lBZpguT2rrVlJTAQs
 
@@ -2033,7 +2033,7 @@ http://uhugktfh.megogo.xyz/iptv/BV4SSQ9PRKF2CW/11123/index.m3u8
 #EXTGRP:Мультфильмы
 http://uhugktfh.megogo.xyz/iptv/BV4SSQ9PRKF2CW/15520/index.m3u8
 
-#EXTINF:0 tvg-name="VF Мультфильмы СССР" tvg-id="vf-multfilmy-sssr" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/4668.png" tvg-rec="7",VF Мультфильмы СССР [Проф. Работы]
+#EXTINF:0 tvg-name="VF Мультфильмы СССР" tvg-id="vf-multfilmy-sssr" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/4668.png" tvg-rec="7",VF Мультфильмы СССР
 #EXTGRP:Мультфильмы
 http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd-NZXVzxn-5nG-V_i8HN8fO3bE9RHt3nyw8Lnk0lk9OeA1WkHk1KBlg1NGaQzpXXMU
 
@@ -2123,7 +2123,7 @@ http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/13084/index.m3u8
 
 #EXTINF:0 tvg-name="VF Уральские пельмени" tvg-id="vf-uralskie-pelmeni" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/6417.png" tvg-rec="0",VF Уральские пельмени
 #EXTGRP:Развлекательные;Юмор;Шоу
-http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd-NZXVzxn-5nG-V_i8HN8fOanLlJy4j5_Q9SSt9vXpKWsy9Unp56MIi84rzuHTExZ0
+http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/18198/index.m3u8
 
 #EXTINF:0 tvg-name="VF Наша Раша" tvg-id="vf-nasharasha" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/6153.png" tvg-rec="0",VF Наша Раша
 #EXTGRP:Развлекательные;Юмор;Шоу
@@ -2151,7 +2151,7 @@ http://91.205.196.7:8000/play/a026
 
 #EXTINF:-1 tvg-name="Авто 24" tvg-id="avto24" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/авто_24.png",Авто 24
 #EXTGRP:Познавательные;Хобби
-http://195.64.140.147:10118/118
+http://185.184.233.210:5000/udp/225.1.2.138:1234
 
 #EXTINF:-1 tvg-name="Арсенал" tvg-id="arsenaltv" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/арсенал.png",Арсенал
 #EXTGRP:Познавательные
@@ -2215,7 +2215,7 @@ http://s.only4.tv/0252/video.m3u8?token=JrLZMb4oeo
 
 #EXTINF:-1 tvg-name="Здоровое ТВ" tvg-id="zdorovoe-tv" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/здоровое_тв.png",Здоровое ТВ
 #EXTGRP:Познавательные;Здоровье
-https://flussonic.mkpnet.ru/tv-92fa9d648cab0f3f/video.m3u8
+http://cdntv.online/high/wkb8rh2jd6/451.mpeg
 
 #EXTINF:-1 tvg-id="zootv" tvg-logo="https://telezoo.tv/img/logos/9746.svg",Зоо ТВ
 #EXTGRP:Познавательные
@@ -2255,7 +2255,7 @@ http://v4.proofix.ru/0mir/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="Охота и рыбалка" tvg-id="oxota-i-rybalka" tvg-logo="https://iptvx.one/picons/oxota-i-rybalka.png",ОХОТА И РЫБАЛКА
 #EXTGRP:Познавательные;Хобби
-http://195.64.140.147:10039/39
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 
 #EXTINF:-1 tvg-name="Паранормальный Архив" tvg-id="no_epg" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/paranormal-archive.gif",Паранормальный Архив [no 24/7]
 #EXTGRP:Познавательные;Хобби
@@ -2269,9 +2269,9 @@ http://s.only4.tv/0145/video.m3u8?token=JrLZMb4oeo
 #EXTGRP:Познавательные
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-name="Сити Эдем - МедЗдрав" tvg-id="no_epg" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_медздрав_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_медздрав.png",Сити Эдем - МедЗдрав
+#EXTINF:-1 tvg-name="Сити Эдем - МедЗдрав" tvg-id="no_epg" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_медздрав_logo.png" url-scrlogo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/сити_эдем_медздрав.png",Сити Эдем - МедЗдрав [Проф. Работы]
 #EXTGRP:Познавательные;Здоровье
-https://cityeden.catcast.tv/content/47519/index.m3u8
+https://cityeden.catcast.tv/content/47519/index.m3u8?password=loganet
 
 #EXTINF:-1 tvg-name="Терра Инкогнита" tvg-id="terra-inkognita" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/terra_incognita.png",Терра Инкогнита
 #EXTGRP:Познавательные
@@ -2325,7 +2325,7 @@ http://xxot9n16.megogo.xyz/iptv/T9H75A85UBLDTFZDN74YZ4G6/15514/index.m3u8
 #EXTGRP:Познавательные;Хобби
 http://xxot9n16.megogo.xyz/iptv/T9H75A85UBLDTFZDN74YZ4G6/15513/index.m3u8
 
-#EXTINF:0 tvg-name="VF Путешествия" tvg-id="no_epg" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/5994.png" tvg-rec="0",VF Путешествия
+#EXTINF:0 tvg-name="VF Путешествия" tvg-id="no_epg" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/vf_logo.png" url-scrlogo="http://epg.one/img2/5994.png" tvg-rec="0",VF Путешествия [Проф. Работы]
 #EXTGRP:Познавательные;Хобби
 http://185.221.213.254/live/stream112.php?q=h0c5Eyuek0CppzJQmzPiyBmI9DfhNnGVuNxzdYNOfd-NZXVzxn-5nG-V_i8HN8fO0-kjR2oP-9O7061V5F-ME6343ShBXcpRojXdgUUDM1Q
 
@@ -2339,7 +2339,7 @@ http://apdn2s9z.tvclub.xyz/iptv/NPCQ4SE794WFSU/16139/index.m3u8
 
 #EXTINF:-1 tvg-name="ZooПарк" tvg-id="zoopark" tvg-logo="http://epg.one/img2/367.png",ZooПарк
 #EXTGRP:Познавательные;Природа 🐈
-http://195.64.140.147:10170/170
+http://85.117.61.84/zoo/index.m3u8
 
 #EXTINF:-1 tvg-name="1MED TV" tvg-id="no_epg" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/1med-tv.png",1MED TV
 #EXTGRP:Познавательные
@@ -2453,7 +2453,7 @@ http://85.117.61.97:8000/play/a038/index.m3u8
 
 #EXTINF:-1 tvg-name="Setanta Sports 2" tvg-id="setanta-sports-plus" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/setanta_sports2_logo.png",Setanta Sports 2
 #EXTGRP:Спорт ⚽️
-http://cdntv.online/high/wkb8rh2jd6/1824.mpeg
+http://cdntv.online/high/wkb8rh2jd6/1022.mpeg
 
 #EXTINF:-1 tvg-name="viju+ Sport" tvg-id="viasat-sport" logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/viju_плюс_sport_logo.png" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/viju_плюс_sport.png",Viju+ Sport
 #EXTGRP:Спорт ⚽️
@@ -2464,9 +2464,9 @@ http://91.205.196.7:8000/play/a02y
 rtmp://vkvsd158.okcdn.ru/playback/10332204051428?stkn=hVx0kn1sfv1eSrGAlIcUsySgZkHrd9_xf3lTnhlbP9v3QWoCIPDZ6tWCko0yGbsh45skapyzpt4&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
 
-#EXTINF:-1  tvg-name="CineMan Фитнес" tvg-id="cineman-fitnes" tvg-logo="https://iptvx.one/picons/cineman-fitnes.png",CineMan Фитнес FHD [НЕ Исправен!]
+#EXTINF:-1  tvg-name="CineMan Фитнес" tvg-id="cineman-fitnes" tvg-logo="https://iptvx.one/picons/cineman-fitnes.png",CineMan Фитнес FHD
 #EXTGRP:Фитнес
-https://live.uspeh.my/8771/video.m3u8?token=XXM4p2j6rPXVpT18
+https://live.uspeh.my/8771/video.m3u8?token=p38CeA56C8wzWCm3
 
 
 
@@ -2528,7 +2528,7 @@ http://cdn-01.bonus-tv.ru/kriktv_edge/index.m3u8
 
 #EXTINF:-1 audio-track="rus" tvg-name="Кто есть кто" tvg-id="kto-est-kto" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/кто_есть_кто.png",кто есть кто
 #EXTGRP:Документальные;Познавательные
-http://195.64.140.147:10165/165
+http://cdntv.online/high/wkb8rh2jd6/1974.mpeg
 
 #EXTINF:-1 tvg-name="ЛДПР ТВ" tvg-id="ldpr-tv" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/лдпр_тв.png",ЛДПР ТВ
 #EXTGRP:Политические;Новостные
@@ -2572,7 +2572,7 @@ http://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R03_OTT_CT_TAMB_NOVIY_VEK/variant
 
 #EXTINF:-1 tvg-name="НТВ-Мир" tvg-id="ntv-mir" tvg-logo="https://i.postimg.cc/902dpFH9/9bbd17280355de2606b33e4e19a5f287.png" channelId="450" tvg-name="НТВ-Мир" tvg-id="ntv-mir",НТВ Мир
 #EXTGRP:Информационный;Развлекательные
-http://cdntv.online/high/wkb8rh2jd6/1018.mpeg
+https://streaming.thestream.cyou/live/213-req_offset_28000000-req_window_0-1k_v5.m3u8
 
 #EXTINF:-1 tvg-name="НТВ-Право" tvg-id="ntv-pravo" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/НТВправо.png",НТВ Право
 #EXTGRP:Документально-познавательный
@@ -2646,7 +2646,7 @@ https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
 #EXTGRP:Новости 🌐
 http://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/playlist.m3u8
 
-#EXTINF:-1 catchup-days="7" tvg-name="TV Губерния" tvg-id="tv-guberniya" url-scrlogo="https://tv-gubernia.ru/wp-content/themes/tv-gubernia/img/logo_ny.png" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/ТВ_Губерния_logo.png",ТВ-Губерния
+#EXTINF:-1 catchup-days="7" tvg-name="TV Губерния" tvg-id="tv-guberniya" url-scrlogo="https://tv-gubernia.ru/wp-content/themes/tv-gubernia/img/logo_ny.png" tvg-logo="https://gitflic.ru/project/romzes_25/playlisttv/blob/raw?file=imgtv/ТВ_Губерния_logo.png",ТВ-Губерния [Проф. Работы]
 #EXTGRP:Региональные
 https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_VRZH_TVGUBERNIYA/variant.m3u8?version=2
 
